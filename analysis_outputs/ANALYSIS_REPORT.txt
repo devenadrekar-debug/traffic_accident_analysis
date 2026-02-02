@@ -1,0 +1,81 @@
+======================================================================
+🚗 TRAFFIC ACCIDENT ANALYSIS REPORT
+   India Road Accidents (2016-2019)
+======================================================================
+
+📊 OVERALL STATISTICS
+----------------------------------------------------------------------
+Total Accidents (2016): 961,304
+Total Accidents (2017): 929,820
+Total Accidents (2018): 934,088
+Total Accidents (2019): 898,004
+
+Grand Total (2016-2019): 3,723,216
+Overall Growth Rate: -6.58%
+
+🏆 TOP 10 STATES BY TOTAL ACCIDENTS
+----------------------------------------------------------------------
+         State  Total_Accidents  Growth_Rate_%
+        Total           1861608      -6.584806
+    Tamil Nadu           258141     -19.883524
+Madhya Pradesh           209437      -6.119840
+     Karnataka           169310      -8.434115
+ Uttar Pradesh           159535      19.543974
+        Kerala           159182       4.289701
+   Maharashtra           144373     -17.435679
+Andhra Pradesh            97082     -11.636130
+     Rajasthan            90401       1.794850
+     Telangana            89095      -5.440358
+
+📈 TOP 10 STATES BY GROWTH RATE
+----------------------------------------------------------------------
+            State  Growth_Rate_%
+         Nagaland     377.333333
+          Manipur      24.907063
+            Bihar      21.710046
+    Uttar Pradesh      19.543974
+          Tripura      17.594255
+            Assam      12.306658
+        Jharkhand       5.778589
+Jammu and Kashmir       5.362661
+           Odisha       5.051272
+           Kerala       4.289701
+
+📉 STATES WITH DECLINE
+----------------------------------------------------------------------
+                      State  Growth_Rate_%
+                 Chandigarh     -28.738318
+                    Mizoram     -25.301205
+                West Bengal     -25.198822
+                      Delhi     -23.932203
+                     Sikkim     -22.857143
+                  Meghalaya     -22.258065
+                    Gujarat     -22.018391
+                 Puducherry     -21.177803
+                        Goa     -20.074349
+                 Tamil Nadu     -19.883524
+                Maharashtra     -17.435679
+                Uttarakhand     -15.021999
+             Andhra Pradesh     -11.636130
+           Himachal Pradesh      -9.311869
+                     Punjab      -8.688147
+                  Karnataka      -8.434115
+                     Total       -6.584806
+             Madhya Pradesh      -6.119840
+                  Telangana      -5.440358
+          Arunachal Pradesh      -4.819277
+Andaman and Nicobar Islands      -3.361345
+     Dadra and Nagar Haveli      -2.857143
+              Daman and Diu      -2.816901
+                    Haryana      -2.581449
+
+📁 GENERATED FILES
+----------------------------------------------------------------------
+1. 1_top10_states_total.png
+2. 2_yearly_trend_india.png
+3. 3_top5_states_trend.png
+4. 4_growth_rate_states.png
+5. 5_heatmap_states_years.png
+6. 6_distribution_2019.png
+7. 7_comparison_top_bottom.png
+8. cleaned_traffic_data.csv
